@@ -1,0 +1,14 @@
+{
+    "name": "lua_touch",
+    "version": "1.0.0",
+    "description": "Simple digital GPIO touch/input library with Lua support for ESP32",
+    "keywords": "lua, esp32, esp32s3, gpio, digital, touch, input",
+    "dependencies": {
+        "name": "LuaBLE_OS",
+        "version": "1.0.0",
+        "repository": {
+            "type": "git",
+            "url": "https://github.com/Hyperlab2022/LuaBLE_OS.git"
+        }
+    }
+}
